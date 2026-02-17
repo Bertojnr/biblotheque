@@ -1,0 +1,19 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+*.DS_Store
+
+# Temporary files
+*.tmp
