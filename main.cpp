@@ -1,4 +1,8 @@
+// #include is a literal copy paste command and iostream is a massive header file
+// you are literally adding thousands of lines of code to this file at this spot
 #include <iostream>
+
+
 #include <memory>
 #include "Library.h"
 #include "PhysicalBook.h"
